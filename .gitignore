@@ -1,0 +1,89 @@
+# ================================
+# Operating System Files
+# ================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ================================
+# IDE / Editor
+# ================================
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+.factorypath
+
+# ================================
+# Backend - Java / Maven
+# ================================
+backend/target/
+backend/*.jar
+backend/*.war
+backend/*.class
+backend/*.log
+backend/logs/
+
+# Maven
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# ================================
+# Frontend - Node.js / Vue
+# ================================
+frontend/node_modules/
+frontend/dist/
+frontend/.npm
+frontend/.eslintcache
+frontend/*.log
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+
+# ================================
+# Docker
+# ================================
+*.log
+docker-compose.override.yml
+
+# ================================
+# Environment Variables
+# ================================
+.env
+.env.local
+.env.*.local
+*.env
+
+# ================================
+# Temporary Files
+# ================================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# ================================
+# Build & Distribution
+# ================================
+build/
+dist/
+out/
+*.war
+*.ear
