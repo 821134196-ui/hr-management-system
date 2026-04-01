@@ -363,7 +363,7 @@ const loadData = async () => {
   try {
     const res = await employeeApi.page({
       ...searchForm,
-      page: 1,
+      page: pagination.page,
       size: pagination.size
     })
     tableData.value = res.data.records
@@ -439,6 +439,7 @@ const handleDelete = async (id) => {
   try {
     await employeeApi.delete(id)
     ElMessage.success('删除成功')
+    loadData()
   } catch (error) {
     console.error('Failed to delete:', error)
   }
